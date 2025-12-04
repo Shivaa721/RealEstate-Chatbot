@@ -1,0 +1,26 @@
+# ------------------
+# 1. Project Dependencies (DO NOT COMMIT)
+# ------------------
+/frontend/node_modules
+/backend/venv
+/backend/.venv
+
+# ------------------
+# 2. Build & Cache Artifacts
+# ------------------
+/frontend/.next
+/frontend/dist
+/frontend/out
+__pycache__/
+*.pyc
+
+# ------------------
+# 3. Sensitive and System Files (CRITICAL: Contains your API Key)
+# ------------------
+.env
+.env.local
+.env.development
+.env.production
+.DS_Store
+Thumbs.db
+npm-debug.log
